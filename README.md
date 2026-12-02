@@ -54,10 +54,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 python -m pip install -r .\practica04\requirements.txt
 
 
-cd .\practica01
-python -m unittest -v
-
-cd ..\practica02
+cd .\practica01 y 02
 python -m unittest -v
 
 cd ..\practica03
