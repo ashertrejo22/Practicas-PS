@@ -50,11 +50,25 @@ python -m pip install -r requirements.txt
 ## Comandos
 
 ```bash
-python lexer.py ejemplos/imp_base.imp
+python -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r .\practica04\requirements.txt
+
+
+cd .\practica01
 python -m unittest -v
-python lexer.py ejemplos/imp_mas_mas.imp
-python lexer.py ejemplos/error_lexico.imp
+
+cd ..\practica02
+python -m unittest -v
+
+cd ..\practica03
+python -m unittest -v
+python -m src.compiler ejemplos/imp_mas_mas.imp
+python -m src.compiler ejemplos/error_tipos.imp
+
 ```
+
 
 Al inicio, las pruebas de IMP deben pasar y las de IMP++ deben aparecer como
 `skipped`. El ejemplo `error_lexico.imp` debe terminar con línea, columna y
